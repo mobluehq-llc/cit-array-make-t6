@@ -1,9 +1,19 @@
 {
   "title": "Covering array for the MAKE model at strength 6: 132 rows",
   "upload_type": "dataset",
-  "version": "v1.0",
+  "version": "v1.0.1",
   "description": "<p>A 132-row constrained covering array of strength 6 for the MAKE model (10 binary parameters, one constraint; CT Competition INDUSTRIAL_10). It is smaller than the 137 rows reported by Petke, Cohen, Harman and Yoo (IEEE Transactions on Software Engineering, 2015); we found no smaller figure for this model. A standard-library Python checker is included.</p>",
-  "creators": [{"name": "Faust, Adam", "affiliation": "MOBLUEHQ, Inc."}],
+  "creators": [
+    {
+      "name": "Faust, Adam",
+      "affiliation": "MOBLUEHQ, Inc."
+    }
+  ],
   "license": "cc-by-4.0",
-  "keywords": ["combinatorial testing", "covering array", "constrained covering array", "software testing"]
+  "keywords": [
+    "combinatorial testing",
+    "covering array",
+    "constrained covering array",
+    "software testing"
+  ]
 }
