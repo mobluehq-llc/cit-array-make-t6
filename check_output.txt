@@ -1,0 +1,4 @@
+instance t=6 k=10 domain=2 clauses=1
+declared_rows_in_package=132
+rows 132 distinct 132 violating_rows 0 valid_t_tuples 12320 uncovered 0
+RESULT PASS
