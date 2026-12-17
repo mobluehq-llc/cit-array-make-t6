@@ -6,7 +6,7 @@ and values are numbered from 0.
 
 **Result.** This file, `best.rows.json`, is a covering array of 132 rows. It is smaller
 than the 137 reported in 2015 (Petke et al., IEEE Transactions on Software Engineering,
-doi 10.1109/TSE.2015.2421279). No later figure for this instance was found.
+doi 10.1109/TSE.2015.2421279). No smaller figure for this instance was found; the best in the CT Competition 2023 results is 161.
 
 **Contents.**
 
