@@ -33,3 +33,5 @@ is in `check_output.txt`:
 Verify the files with `shasum -a 256 -c SHA256SUMS`.
 
 **Credit.** Adam Faust, MOBLUEHQ
+
+**Licence.** CC BY 4.0 (see `LICENSE`). Please cite this record or credit "Adam Faust, MOBLUEHQ".
